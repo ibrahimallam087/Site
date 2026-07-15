@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1428"/>
+      <stop offset="1" stop-color="#1a1330"/>
+    </linearGradient>
+    <linearGradient id="stress" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".45" stop-color="#a78bfa"/>
+      <stop offset=".8" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <!-- cantilever beam with triangular mesh, fixed at left, load at right tip -->
+  <!-- wall -->
+  <rect x="90" y="120" width="14" height="260" fill="#334155"/>
+  <g stroke="#64748b" stroke-width="3"><path d="M90 130 l-22 22M90 175 l-22 22M90 220 l-22 22M90 265 l-22 22M90 310 l-22 22M90 355 l-22 22"/></g>
+  <!-- beam body (deflected shape) -->
+  <path d="M104 170 C 300 175, 520 205, 690 265 L 690 330 C 520 275, 300 245, 104 240 Z" fill="url(#stress)" fill-opacity=".85"/>
+  <!-- mesh lines -->
+  <g stroke="#0b1020" stroke-width="1.6" stroke-opacity=".55" fill="none">
+    <path d="M104 205 C 300 210, 520 240, 690 297"/>
+    <path d="M170 172 L 170 242 M 240 176 L 240 246 M 310 182 L 310 250 M 380 190 L 380 256 M 450 200 L 450 264 M 520 213 L 520 275 M 590 229 L 590 291 M 650 246 L 650 312"/>
+    <path d="M104 170 L 170 242 M 170 172 L 240 246 M 240 176 L 310 250 M 310 182 L 380 256 M 380 190 L 450 264 M 450 200 L 520 275 M 520 213 L 590 291 M 590 229 L 650 312 M 650 246 L 690 330"/>
+    <path d="M104 240 L 170 172 M 170 242 L 240 176 M 240 246 L 310 182 M 310 250 L 380 190 M 380 256 L 450 200 M 450 264 L 520 213 M 520 275 L 590 229 M 590 291 L 650 246 M 650 312 L 690 265"/>
+  </g>
+  <!-- load arrow at tip -->
+  <g stroke="#ef4444" stroke-width="5" fill="#ef4444">
+    <line x1="690" y1="180" x2="690" y2="248"/>
+    <path d="M690 262 l-11 -18 h22 z"/>
+  </g>
+  <text x="712" y="205" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ef4444">F</text>
+  <!-- undeformed outline -->
+  <path d="M104 170 H 690 V 240 H 104" fill="none" stroke="#8fa0c0" stroke-width="2" stroke-dasharray="8 8" stroke-opacity=".5"/>
+  <text x="40" y="60" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#dbe4f5">FEA</text>
+  <text x="40" y="465" font-family="Consolas, monospace" font-size="20" fill="#8fa0c0">[K]{u} = {F} &#x2014; von Mises stress</text>
+</svg>

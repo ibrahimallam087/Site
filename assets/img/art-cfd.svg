@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1428"/>
+      <stop offset="1" stop-color="#0f1e3a"/>
+    </linearGradient>
+    <linearGradient id="speed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <!-- streamlines bending over airfoil -->
+  <g fill="none" stroke="url(#speed)" stroke-linecap="round">
+    <path d="M30 110 C 250 100, 350 70, 430 78 S 640 110, 770 100" stroke-width="4" stroke-opacity=".9"/>
+    <path d="M30 160 C 240 150, 330 108, 420 118 S 630 165, 770 152" stroke-width="4"/>
+    <path d="M30 210 C 230 205, 320 150, 415 160 S 620 220, 770 205" stroke-width="5"/>
+    <path d="M30 320 C 240 322, 330 352, 420 345 S 630 300, 770 315" stroke-width="4"/>
+    <path d="M30 370 C 250 372, 350 400, 435 392 S 640 360, 770 368" stroke-width="4" stroke-opacity=".9"/>
+  </g>
+  <!-- airfoil -->
+  <path d="M180 265 C 280 195, 430 195, 560 240 C 620 262, 640 272, 650 280 C 560 292, 300 305, 215 288 C 190 282, 180 273, 180 265 Z"
+        fill="#1e293b" stroke="#7dd3fc" stroke-width="3.5"/>
+  <!-- pressure arrows above/below -->
+  <g stroke="#fb923c" stroke-width="3.5" fill="#fb923c">
+    <line x1="330" y1="180" x2="330" y2="140"/><path d="M330 132 l-7 12 h14 z"/>
+    <line x1="420" y1="172" x2="420" y2="132"/><path d="M420 124 l-7 12 h14 z"/>
+    <line x1="510" y1="185" x2="510" y2="150"/><path d="M510 142 l-7 12 h14 z"/>
+  </g>
+  <text x="40" y="60" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#dbe4f5">CFD</text>
+  <text x="40" y="465" font-family="Consolas, monospace" font-size="20" fill="#8fa0c0">&#x2202;u/&#x2202;t + (u&#xB7;&#x2207;)u = &#x2212;&#x2207;p/&#x3C1; + &#x3BD;&#x2207;&#xB2;u</text>
+</svg>
